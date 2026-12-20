@@ -19,11 +19,11 @@
 <meta name="twitter:title" content="Pratham Kumar | Computer Science Student & Aspiring Software Engineer">
 <meta name="twitter:description" content="Portfolio of Pratham Kumar, a Computer Science and AI student at Newton School of Technology.">
 
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23F6F1E7'/%3E%3Crect x='4' y='4' width='56' height='56' rx='7' fill='none' stroke='%23B8913A' stroke-width='1.5'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='28' fill='%238A6A1F'%3EPK%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23F6F1E7'/%3E%3Crect x='4' y='4' width='56' height='56' rx='7' fill='none' stroke='%23B8913A' stroke-width='1.5'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='28' fill='%238A6A1F'%3EPK%3C/text%3E%3C/svg%3E">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
 
 <script>
   // Mark JS as available so the hero can wait for its entrance animation.
@@ -46,8 +46,7 @@
   "email": "mailto:pratham.k26265@nst.rishihood.edu.in",
   "affiliation": {
     "@type": "CollegeOrUniversity",
-    "name": "Newton School of Technology – Rishihood University",
-    "address": "Sonipat, Haryana, India"
+    "name": "Newton School of Technology – Rishihood University"
   },
   "knowsAbout": ["Python", "C++", "Data Structures and Algorithms", "Competitive Programming"],
   "sameAs": [
@@ -69,7 +68,7 @@
   --white:#FFFFFF;
   --ink:#14120F;
   --ink-2:#1C1915;
-  --ink-muted:#5E574C;
+  --ink-muted:#3D372E;
   --gold:#B8913A;
   --gold-light:#D9BC7A;
   --gold-deep:#8A6A1F;
@@ -77,8 +76,8 @@
   --hairline-strong:rgba(20,18,15,.22);
   --gold-grad:linear-gradient(110deg,#8A6A1F 0%,#8A6A1F 34%,#E2C88C 48%,#B8913A 56%,#8A6A1F 68%,#8A6A1F 100%);
 
-  --f-serif:"Fraunces", Georgia, "Times New Roman", serif;
-  --f-sans:"Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-serif:"Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-sans:"Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   --f-mono:"JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
 
   --ease:cubic-bezier(.22,1,.36,1);
@@ -130,7 +129,7 @@ h1,h2,h3,h4{margin:0;font-weight:400}
   font-family:var(--f-serif);font-size:clamp(40px,6.2vw,92px);line-height:1.02;letter-spacing:-.025em;
   font-variation-settings:"opsz" 144;
 }
-.h2 em,.h3 em{font-style:italic;color:var(--gold-deep)}
+.h2 em,.h3 em{font-style:normal;color:var(--gold-deep)}
 .lead{font-size:clamp(17px,1.35vw,20px);color:var(--ink-muted);max-width:60ch}
 p{margin:0 0 1em}
 
@@ -149,7 +148,10 @@ p{margin:0 0 1em}
 @keyframes shine{from{background-position:100% 0}to{background-position:0 0}}
 
 /* Split words */
-.w{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .06em .14em 0;margin:0 -.06em -.14em 0}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .06em .24em 0;margin:0 -.06em -.24em 0}
+.pd{margin-left:-.05em}
+/* give gradient text room for descenders (background-clip paints only inside the box) */
+.is-split .gold .wi,.gold{padding-bottom:.22em;margin-bottom:-.22em}
 .wi{display:inline-block;will-change:transform}
 
 /* Chapter markers */
@@ -159,7 +161,7 @@ p{margin:0 0 1em}
 .chapter .tail{font-family:var(--f-mono);font-size:11px;letter-spacing:.14em;color:var(--ink-muted);text-transform:uppercase;white-space:nowrap}
 
 /* Placeholders */
-.ph{font-family:var(--f-serif);font-style:italic;color:var(--ink-muted);border-bottom:1px dashed var(--gold);padding-bottom:1px}
+.ph{font-family:var(--f-serif);font-style:normal;color:var(--ink-muted);border-bottom:1px dashed var(--gold);padding-bottom:1px}
 .ph-tag{display:inline-block;margin-left:8px;font-family:var(--f-mono);font-style:normal;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-deep);border:1px solid rgba(184,145,58,.5);padding:2px 7px;border-radius:999px;vertical-align:middle}
 
 /* =========================================================
@@ -220,7 +222,7 @@ p{margin:0 0 1em}
 .loader .stage{position:absolute;inset:0;display:grid;place-items:center;transition:opacity .4s var(--ease)}
 .loader.done .stage{opacity:0}
 .loader .mark{width:min(260px,52vw)}
-.loader .mark text{font-family:var(--f-serif);font-style:italic;font-size:118px;fill:transparent;stroke:var(--gold);stroke-width:1;stroke-dasharray:620;stroke-dashoffset:620;animation:drawText 1.5s var(--ease) .1s forwards}
+.loader .mark text{font-family:var(--f-serif);font-style:normal;font-size:118px;fill:transparent;stroke:var(--gold);stroke-width:1;stroke-dasharray:620;stroke-dashoffset:620;animation:drawText 1.5s var(--ease) .1s forwards}
 .loader .mark .fillt{fill:var(--gold-deep);stroke:none;opacity:0;animation:fadeIn .6s ease 1.2s forwards}
 @keyframes drawText{to{stroke-dashoffset:0}}
 @keyframes fadeIn{to{opacity:1}}
@@ -279,10 +281,10 @@ p{margin:0 0 1em}
 .status i{width:7px;height:7px;border-radius:50%;background:var(--gold);position:relative}
 .status i::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:1px solid var(--gold);animation:pulse 2.4s var(--ease) infinite}
 @keyframes pulse{0%{transform:scale(.4);opacity:1}100%{transform:scale(1.8);opacity:0}}
-.greet{font-family:var(--f-serif);font-style:italic;font-size:clamp(20px,2vw,28px);color:var(--gold-deep);margin:28px 0 14px}
+.greet{font-family:var(--f-serif);font-style:normal;font-size:clamp(20px,2vw,28px);color:var(--gold-deep);margin:28px 0 14px}
 .hero h1{font-size:clamp(46px,8.4vw,138px);line-height:.96;letter-spacing:-.045em;max-width:13.5em}
 .hero h1 .a{font-family:var(--f-sans);font-weight:500;display:block}
-.hero h1 .b{font-family:var(--f-serif);font-style:italic;font-weight:350;letter-spacing:-.025em;display:block;font-variation-settings:"opsz" 144;padding-right:.1em}
+.hero h1 .b{font-family:var(--f-serif);font-style:normal;font-weight:350;letter-spacing:-.025em;display:block;font-variation-settings:"opsz" 144;padding-right:.1em}
 .hero-foot{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);margin-top:clamp(28px,4vw,52px);align-items:end}
 .roles{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);margin-bottom:16px;display:flex;flex-wrap:wrap;gap:8px 20px}
 .roles span{display:inline-flex;align-items:center;gap:9px}
@@ -292,7 +294,7 @@ p{margin:0 0 1em}
 .badge{position:absolute;z-index:3;right:clamp(24px,7vw,120px);top:calc(var(--nav-h) + 12vh);width:clamp(112px,10vw,148px);aspect-ratio:1;display:grid;place-items:center}
 .badge svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 22s linear infinite}
 .badge text{font-family:var(--f-mono);font-size:7.4px;fill:var(--ink)}
-.badge .core{width:44%;aspect-ratio:1;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;font-family:var(--f-serif);font-style:italic;font-size:clamp(18px,1.6vw,24px);color:var(--gold-deep);transition:background .5s var(--ease),color .5s}
+.badge .core{width:44%;aspect-ratio:1;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;font-family:var(--f-serif);font-style:normal;font-size:clamp(18px,1.6vw,24px);color:var(--gold-deep);transition:background .5s var(--ease),color .5s}
 .badge:hover .core{background:var(--ink);color:var(--gold-light)}
 @keyframes spin{to{transform:rotate(360deg)}}
 .scroll-cue{position:absolute;z-index:2;left:50%;bottom:26px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:10px;font-family:var(--f-mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-muted)}
@@ -308,7 +310,7 @@ html.no-loader .loader{display:none}
 .marquee{border-top:1px solid var(--hairline);border-bottom:1px solid var(--hairline);padding:clamp(18px,2.4vw,30px) 0;overflow:hidden;white-space:nowrap}
 .marquee-track{display:inline-flex;will-change:transform}
 .marquee-track span{font-family:var(--f-serif);font-size:clamp(44px,7.4vw,118px);line-height:1;letter-spacing:-.02em;padding-right:.45em;color:transparent;-webkit-text-stroke:1px var(--gold)}
-.marquee-track span.f{color:var(--ink);-webkit-text-stroke:0;font-style:italic}
+.marquee-track span.f{color:var(--ink);-webkit-text-stroke:0;font-style:normal}
 .marquee-track span.star{color:var(--gold);-webkit-text-stroke:0;font-size:clamp(24px,3.4vw,52px);vertical-align:middle;position:relative;top:-.2em}
 
 /* =========================================================
@@ -323,12 +325,12 @@ html.no-loader .loader{display:none}
 .facts dd{margin:0;font-size:16px;line-height:1.45}
 .about-body{grid-column:6/13}
 .quote{font-family:var(--f-serif);font-size:clamp(26px,3.2vw,46px);line-height:1.18;letter-spacing:-.015em;margin:0 0 clamp(32px,4vw,56px);font-variation-settings:"opsz" 96}
-.quote::before{content:"“";display:block;font-size:2.4em;line-height:.6;color:var(--gold);margin-bottom:.12em;font-style:italic}
+.quote::before{content:"“";display:block;font-size:2.4em;line-height:.6;color:var(--gold);margin-bottom:.12em;font-style:normal}
 .quote .qw{transition:opacity .2s}
 .about-body .cols{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,40px);color:var(--ink-muted)}
 .about-body .cols p{font-size:16.5px}
 .signature{margin-top:28px;display:flex;align-items:center;gap:16px}
-.signature span{font-family:var(--f-serif);font-style:italic;font-size:30px;color:var(--gold-deep)}
+.signature span{font-family:var(--f-serif);font-style:normal;font-size:30px;color:var(--gold-deep)}
 .signature i{flex:1;max-width:120px;height:1px;background:var(--gold)}
 
 /* =========================================================
@@ -342,7 +344,7 @@ html.no-loader .loader{display:none}
 .skill-row .line{position:absolute;left:0;right:0;top:0;height:1px;background:var(--hairline-strong);transform-origin:left}
 .skill-row::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--ivory-deep);transform:scaleX(0);transform-origin:left;transition:transform .7s var(--ease)}
 .skill-row:hover::before{transform:scaleX(1)}
-.skill-row .num{font-family:var(--f-serif);font-style:italic;font-size:30px;color:var(--gold)}
+.skill-row .num{font-family:var(--f-serif);font-style:normal;font-size:30px;color:var(--gold)}
 .skill-row h3{font-family:var(--f-serif);font-size:clamp(26px,2.8vw,40px);line-height:1.1;letter-spacing:-.015em}
 .tags{display:flex;flex-wrap:wrap;gap:10px}
 .tag{display:inline-flex;align-items:center;gap:9px;padding:9px 16px;border:1px solid var(--hairline-strong);border-radius:999px;font-size:14.5px;font-weight:500;background:rgba(255,255,255,.5);transition:transform .4s var(--ease),border-color .4s}
@@ -391,6 +393,7 @@ html.no-loader .loader{display:none}
 .stat dd .sub{display:block;width:100%;font-family:var(--f-mono);font-size:10.5px;letter-spacing:.06em;color:rgba(246,241,231,.5);text-transform:uppercase;margin-top:2px}
 .stat dd small{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;color:rgba(246,241,231,.55);text-transform:uppercase}
 .stat .ph{color:rgba(246,241,231,.6);font-size:20px;border-color:rgba(217,188,122,.6)}
+.roll{display:inline-flex;white-space:nowrap}
 .digit{display:inline-block;height:1em;overflow:hidden;line-height:1;vertical-align:top}
 .reel{display:flex;flex-direction:column;transition:transform 1.8s var(--ease)}
 .reel span{height:1em;line-height:1}
@@ -413,7 +416,7 @@ html.no-loader .loader{display:none}
 .project .preview{position:relative;aspect-ratio:4/3;background:var(--white);border:1px solid var(--hairline);border-radius:var(--radius);overflow:hidden;box-shadow:0 30px 60px -40px rgba(70,50,10,.35)}
 .preview .pv-label{position:absolute;left:18px;top:16px;font-family:var(--f-mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-muted);display:flex;gap:10px;align-items:center;z-index:2}
 .preview .pv-label i{width:6px;height:6px;border-radius:50%;background:var(--gold)}
-.preview .pv-soon{position:absolute;right:16px;bottom:14px;font-family:var(--f-serif);font-style:italic;font-size:15px;color:var(--gold-deep);z-index:2}
+.preview .pv-soon{position:absolute;right:16px;bottom:14px;font-family:var(--f-serif);font-style:normal;font-size:15px;color:var(--gold-deep);z-index:2}
 .preview .pv-grid{position:absolute;inset:0;background-image:linear-gradient(var(--hairline) 1px,transparent 1px),linear-gradient(90deg,var(--hairline) 1px,transparent 1px);background-size:32px 32px;opacity:.45;mask-image:radial-gradient(70% 70% at 50% 50%,#000,transparent)}
 .project .pnum{font-family:var(--f-serif);font-size:clamp(72px,9vw,140px);line-height:.85;color:transparent;-webkit-text-stroke:1px var(--gold);letter-spacing:-.04em}
 .project .cat{display:inline-block;margin:18px 0 10px;font-family:var(--f-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-deep);border:1px solid rgba(184,145,58,.5);padding:5px 11px;border-radius:999px}
@@ -462,7 +465,7 @@ html.no-loader .loader{display:none}
 .seal{flex:none;width:clamp(96px,10vw,130px);aspect-ratio:1;position:relative;display:grid;place-items:center}
 .seal svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 40s linear infinite}
 .seal text{font-family:var(--f-mono);font-size:6.6px;fill:var(--gold-deep)}
-.seal b{font-family:var(--f-serif);font-style:italic;font-weight:400;font-size:24px;color:var(--gold-deep)}
+.seal b{font-family:var(--f-serif);font-style:normal;font-weight:400;font-size:24px;color:var(--gold-deep)}
 .edu-meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:clamp(32px,4vw,52px) 0;border-top:1px solid var(--hairline);border-bottom:1px solid var(--hairline)}
 .edu-meta div{padding:20px 20px 20px 0}
 .edu-meta div+div{padding-left:20px;border-left:1px solid var(--hairline)}
@@ -627,6 +630,66 @@ footer{padding:clamp(40px,6vw,80px) 0 28px;border-top:1px solid var(--hairline);
   .pfields div{padding:7px 0}
 }
 
+/* =========================================================
+   TYPE + LAYOUT REFRESH: one bold sans, no italics, compact sections
+   ========================================================= */
+body{font-weight:500;color:var(--ink)}
+em,i,cite{font-style:normal}
+.h2{font-weight:800;letter-spacing:-.04em;line-height:1;font-size:clamp(38px,5.4vw,80px)}
+.h2 em{color:var(--gold-deep)}
+.hero h1{letter-spacing:-.05em}
+.hero h1 .a{font-weight:800}
+.hero h1 .b{font-weight:800;letter-spacing:-.05em}
+.greet{font-weight:700;font-size:clamp(18px,1.6vw,22px)}
+.lead,.hero-intro{color:var(--ink-muted);font-weight:500}
+.hero-intro{font-size:clamp(17px,1.35vw,20px);max-width:44ch}
+.roles,.chapter .num,.eyebrow{font-weight:600}
+.brand{font-weight:800;letter-spacing:-.02em}
+.nav-links a{font-weight:700}
+.menu li a{font-weight:800;letter-spacing:-.03em}
+.btn{font-weight:700}
+.badge .core{font-weight:800;font-size:clamp(16px,1.4vw,20px)}
+.loader .mark text{font-family:var(--f-sans);font-weight:800;font-size:104px;letter-spacing:-4px}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,5vw,80px);align-items:start}
+.about-copy p{font-size:clamp(16px,1.25vw,18px);color:var(--ink-muted);max-width:56ch}
+.about-copy .about-lead{font-size:clamp(22px,2.2vw,32px);line-height:1.25;font-weight:700;color:var(--ink);letter-spacing:-.02em;margin-bottom:18px}
+
+/* Skills: no numerals */
+.skill-row{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) 40px}
+.skill-row h3{font-weight:700;letter-spacing:-.02em;font-size:clamp(22px,2.2vw,32px)}
+.tag{font-weight:600}
+
+/* Problem solving */
+.term-id h3{font-weight:800;letter-spacing:-.02em}
+.stat dd{font-weight:800;letter-spacing:-.02em}
+.stat .ph{font-weight:600}
+
+/* Education: one compact row */
+.edu-sec{padding:clamp(56px,7vw,96px) 0}
+.edu-row{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) auto;gap:clamp(16px,3vw,40px);align-items:center;padding:clamp(22px,2.6vw,32px) 0;border-top:1px solid var(--hairline-strong);border-bottom:1px solid var(--hairline-strong)}
+.edu-row h2{font-size:clamp(20px,2vw,28px);font-weight:800;letter-spacing:-.02em;line-height:1.2}
+.edu-row p{margin:0;color:var(--ink-muted);font-weight:600}
+.edu-row .yr{font-family:var(--f-mono);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--gold);color:var(--gold-deep);padding:7px 14px;border-radius:999px;white-space:nowrap}
+
+/* Journey: clean list */
+.tl-item h3{font-weight:700;letter-spacing:-.02em;margin-bottom:0}
+.tl-item{padding-bottom:clamp(28px,3.4vw,44px)}
+
+/* Contact */
+.contact .h2{font-size:clamp(40px,6.4vw,100px)}
+.mail{font-weight:800;letter-spacing:-.03em;font-size:clamp(18px,3vw,46px)}
+footer{padding:28px 0}
+.fbar{margin-top:0;padding-top:0;border-top:0}
+
+@media (max-width:1023px){
+  .about-grid{grid-template-columns:1fr}
+  .skill-row{grid-template-columns:1fr}
+  .skill-row .tags{grid-column:auto}
+  .edu-row{grid-template-columns:1fr;gap:10px;justify-items:start}
+}
+
 /* Reduced motion */
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.2s!important}
@@ -667,7 +730,6 @@ footer{padding:clamp(40px,6vw,80px) 0 28px;border-top:1px solid var(--hairline);
         <li><a href="#projects">Projects</a></li>
         <li><a href="#education">Education</a></li>
         <li><a href="#journey">Journey</a></li>
-        <li><a href="#interests">Interests</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
@@ -684,11 +746,9 @@ footer{padding:clamp(40px,6vw,80px) 0 28px;border-top:1px solid var(--hairline);
     <li><a href="#projects"><span>05</span>Projects</a></li>
     <li><a href="#education"><span>06</span>Education</a></li>
     <li><a href="#journey"><span>07</span>Journey</a></li>
-    <li><a href="#interests"><span>08</span>Interests</a></li>
     <li><a href="#contact"><span>09</span>Contact</a></li>
   </ol>
   <div class="menu-foot">
-    <span class="mono" style="color:var(--ink-muted)">Sonipat, India</span>
     <div class="socials" data-socials></div>
   </div>
 </div>
@@ -697,11 +757,6 @@ footer{padding:clamp(40px,6vw,80px) 0 28px;border-top:1px solid var(--hairline);
 
 <!-- ===================== 01 HERO ===================== -->
 <section class="hero" id="home" aria-labelledby="hero-title" data-bg="#F6F1E7">
-  <canvas class="flow" id="heroFlow" aria-hidden="true"></canvas>
-
-  <div class="hero-meta tl hero-anim">(01) — Portfolio</div>
-  <div class="hero-meta tr hero-anim">Portfolio — <b>2026</b><br>First Year · CS &amp; AI</div>
-  <div class="hero-meta bl hero-anim">Sonipat, India — <b data-ist>--:--:--</b> IST</div>
 
   <a href="#about" class="badge hero-anim magnetic" aria-label="Scroll to About section">
     <svg viewBox="0 0 120 120" aria-hidden="true">
@@ -721,7 +776,7 @@ footer{padding:clamp(40px,6vw,80px) 0 28px;border-top:1px solid var(--hairline);
     <div class="hero-foot">
       <div class="hero-anim">
         <p class="roles"><span>Computer Science Student</span><span>Competitive Programmer</span><span>Aspiring Software Engineer</span></p>
-        <p class="hero-intro">I'm a first-year CS and AI student passionate about programming, problem-solving, and building technology. Currently sharpening my DSA skills, exploring software development, and turning ideas into projects.</p>
+        <p class="hero-intro">First-year CS &amp; AI student focused on DSA, competitive programming and building software.</p>
       </div>
       <div class="ctas hero-anim">
         <a href="#projects" class="btn btn-primary magnetic"><span class="lbl"><span data-text="Explore My Work">Explore My Work</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -734,45 +789,16 @@ footer{padding:clamp(40px,6vw,80px) 0 28px;border-top:1px solid var(--hairline);
   <div class="scroll-cue hero-anim" aria-hidden="true">Scroll<i></i></div>
 </section>
 
-<!-- Marquee -->
-<div class="marquee" aria-hidden="true">
-  <div class="marquee-track" data-marquee>
-    <span>Problem Solving</span><span class="star">✦</span><span class="f">Data Structures</span><span class="star">✦</span><span>Algorithms</span><span class="star">✦</span><span class="f">C++</span><span class="star">✦</span><span>Python</span><span class="star">✦</span>
-  </div>
-</div>
-
 <!-- ===================== 02 ABOUT ===================== -->
 <section class="section" id="about" aria-labelledby="about-title" data-bg="#F6F1E7">
-  <div class="wrap about-grid">
-    <div class="about-head">
-      <div class="chapter"><span class="num">(02) — About</span><span class="rule"></span><span class="tail">Who I am</span></div>
+  <div class="wrap">
+    <div class="chapter"><span class="num">(02) — About</span><span class="rule"></span></div>
+    <div class="about-grid">
       <h2 class="h2 split-words" id="about-title">About <em>Me</em></h2>
-    </div>
-
-    <aside class="facts" data-reveal>
-      <dl>
-        <div><dt>Name</dt><dd>Pratham Kumar</dd></div>
-        <div><dt>University</dt><dd>Newton School of Technology – Rishihood University (NST-RU)</dd></div>
-        <div><dt>Degree / Field</dt><dd>Computer Science and Artificial Intelligence</dd></div>
-        <div><dt>Academic Year</dt><dd>First Year</dd></div>
-        <div><dt>Current Position</dt><dd>Undergraduate Student</dd></div>
-        <div><dt>Headline</dt><dd>Aspiring Software Engineer | Competitive Programmer | Computer Science Student</dd></div>
-      </dl>
-    </aside>
-
-    <div class="about-body">
-      <p class="quote" data-scrub-words>I believe in consistent learning, building things, solving challenging problems, and improving through practical experience.</p>
-      <div class="cols" data-reveal>
-        <div>
-          <p>I am a first-year Computer Science and Artificial Intelligence student at Newton School of Technology, Rishihood University.</p>
-          <p>I am passionate about programming, problem-solving, competitive programming, and software development.</p>
-        </div>
-        <div>
-          <p>Currently, I am strengthening my foundations in Data Structures and Algorithms, exploring different areas of computer science, and working on practical projects to transform my knowledge into real-world applications.</p>
-          <p>My long-term ambition is to become a highly skilled Software Engineer and work with leading product-based technology companies.</p>
-        </div>
+      <div class="about-copy" data-reveal>
+        <p class="about-lead">First-year Computer Science and AI student at Newton School of Technology, Rishihood University.</p>
+        <p>I'm building strong foundations in Data Structures and Algorithms, practising competitive programming, and working on practical projects. Goal: become a skilled software engineer at a leading product company.</p>
       </div>
-      <div class="signature" data-reveal><span>Pratham Kumar</span><i></i></div>
     </div>
   </div>
 </section>
@@ -780,22 +806,21 @@ footer{padding:clamp(40px,6vw,80px) 0 28px;border-top:1px solid var(--hairline);
 <!-- ===================== 03 SKILLS ===================== -->
 <section class="section" id="skills" aria-labelledby="skills-title" data-bg="#FFFFFF">
   <div class="wrap">
-    <div class="chapter"><span class="num">(03) — Skills</span><span class="rule"></span><span class="tail">Technical toolkit</span></div>
+    <div class="chapter"><span class="num">(03) — Skills</span><span class="rule"></span></div>
     <div class="skills-head">
       <h2 class="h2 split-words" id="skills-title">Technical <em>Skills</em></h2>
-      <p class="note">Actively learning and practising</p>
     </div>
     <ul class="skill-list">
-      <li class="skill-row" data-row><span class="line"></span><span class="num">I.</span><h3>Programming Languages</h3>
+      <li class="skill-row" data-row><span class="line"></span><h3>Programming Languages</h3>
         <div class="tags"><span class="tag"><b>PY</b>Python</span><span class="tag"><b>C++</b>C++</span></div>
         <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></li>
-      <li class="skill-row" data-row><span class="line"></span><span class="num">II.</span><h3>Computer Science</h3>
+      <li class="skill-row" data-row><span class="line"></span><h3>Computer Science</h3>
         <div class="tags"><span class="tag"><b>DSA</b>Data Structures and Algorithms</span><span class="tag"><b>CP</b>Competitive Programming</span><span class="tag"><b>PS</b>Problem Solving</span><span class="tag"><b>OOP</b>Object-Oriented Programming</span></div>
         <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></li>
-      <li class="skill-row" data-row><span class="line"></span><span class="num">III.</span><h3>Web Development</h3>
+      <li class="skill-row" data-row><span class="line"></span><h3>Web Development</h3>
         <div class="tags"><span class="tag"><b>&lt;/&gt;</b>HTML</span><span class="tag"><b>{ }</b>CSS</span></div>
         <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></li>
-      <li class="skill-row" data-row><span class="line"></span><span class="num">IV.</span><h3>Developer Tools</h3>
+      <li class="skill-row" data-row><span class="line"></span><h3>Developer Tools</h3>
         <div class="tags"><span class="tag"><b>GIT</b>Git</span><span class="tag"><b>GH</b>GitHub</span></div>
         <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></li>
     </ul>
@@ -807,9 +832,9 @@ footer{padding:clamp(40px,6vw,80px) 0 28px;border-top:1px solid var(--hairline);
   <div class="cp-outer">
     <div class="cp" id="cpPanel">
       <div class="wrap">
-        <div class="chapter"><span class="num">(04) — Problem Solving</span><span class="rule"></span><span class="tail">Codeforces · LeetCode</span></div>
+        <div class="chapter"><span class="num">(04) — Problem Solving</span><span class="rule"></span></div>
         <h2 class="h2 split-words" id="cp-title">Beyond the Code — <em>Problem Solving</em></h2>
-        <p class="lead" data-reveal>Competitive programming is an important part of my technical journey. I actively practice programming problems on Codeforces and LeetCode.</p>
+        <p class="lead" data-reveal>Regular practice on Codeforces and LeetCode. Stats update live.</p>
 
         <div class="term-grid">
           <!-- Codeforces -->
@@ -865,7 +890,7 @@ footer{padding:clamp(40px,6vw,80px) 0 28px;border-top:1px solid var(--hairline);
 <section class="section" id="projects" aria-labelledby="projects-title" data-bg="#F6F1E7">
   <div class="work-pin" id="workPin">
   <div class="wrap work-intro">
-    <div class="chapter"><span class="num">(05) — Projects</span><span class="rule"></span><span class="tail">Selected work</span></div>
+    <div class="chapter"><span class="num">(05) — Projects</span><span class="rule"></span></div>
     <div class="work-head">
       <h2 class="h2 split-words" id="projects-title">Featured <em>Projects</em></h2>
       <p class="lead" data-reveal>Two projects in progress. Full write-ups, code and demos are on the way.</p>
@@ -876,35 +901,13 @@ footer{padding:clamp(40px,6vw,80px) 0 28px;border-top:1px solid var(--hairline);
 </section>
 
 <!-- ===================== 06 EDUCATION ===================== -->
-<section class="section" id="education" aria-labelledby="edu-title" data-bg="#EDE5D3">
+<section class="section edu-sec" id="education" aria-labelledby="edu-title" data-bg="#F6F1E7">
   <div class="wrap">
-    <div class="chapter"><span class="num">(06) — Education</span><span class="rule"></span><span class="tail">Academic record</span></div>
-    <h2 class="h2 split-words" id="edu-title" style="margin-bottom:clamp(36px,5vw,64px)">Education</h2>
-
-    <article class="edu-card" id="eduCard" data-reveal>
-      <svg class="edu-border" aria-hidden="true"><rect class="r1"/><rect class="r2"/></svg>
-      <div class="edu-top">
-        <div>
-          <span class="eyebrow">Institution</span>
-          <h3>Newton School of Technology – Rishihood University</h3>
-        </div>
-        <div class="seal" aria-hidden="true">
-          <svg viewBox="0 0 120 120"><defs><path id="sealc" d="M60,60 m-48,0 a48,48 0 1,1 96,0 a48,48 0 1,1 -96,0"/></defs>
-            <circle cx="60" cy="60" r="57" fill="none" stroke="#B8913A" stroke-width=".8"/>
-            <circle cx="60" cy="60" r="38" fill="none" stroke="#B8913A" stroke-width=".8"/>
-            <text><textPath href="#sealc" textLength="298" lengthAdjust="spacing">COMPUTER SCIENCE • ARTIFICIAL INTELLIGENCE • NST-RU •</textPath></text></svg>
-          <b>PK</b>
-        </div>
-      </div>
-      <dl class="edu-meta">
-        <div><dt>Degree / Field</dt><dd>Computer Science and Artificial Intelligence</dd></div>
-        <div><dt>Academic Year</dt><dd>First Year</dd></div>
-        <div><dt>Location</dt><dd><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Rishihood University, Sonipat, Haryana, India</dd></div>
-      </dl>
-      <div class="edu-slots">
-        <h4>Certifications &amp; records</h4>
-        <div class="slots" id="eduSlots"><!-- rendered from PORTFOLIO_CONFIG.education --></div>
-      </div>
+    <div class="chapter"><span class="num">(06) — Education</span><span class="rule"></span></div>
+    <article class="edu-row" data-reveal>
+      <h2 id="edu-title">Newton School of Technology – Rishihood University</h2>
+      <p>Computer Science and Artificial Intelligence</p>
+      <span class="yr">First Year</span>
     </article>
   </div>
 </section>
@@ -912,97 +915,32 @@ footer{padding:clamp(40px,6vw,80px) 0 28px;border-top:1px solid var(--hairline);
 <!-- ===================== 07 JOURNEY ===================== -->
 <section class="section" id="journey" aria-labelledby="journey-title" data-bg="#F6F1E7">
   <div class="wrap">
-    <div class="chapter"><span class="num">(07) — Learning Journey</span><span class="rule"></span><span class="tail">Current goals</span></div>
+    <div class="chapter"><span class="num">(07) — Learning Journey</span><span class="rule"></span></div>
     <div class="journey-grid">
       <div class="journey-head">
         <h2 class="h2 split-words" id="journey-title">Currently Building. <em>Constantly Improving.</em></h2>
-        <p class="lead" data-reveal>These are the priorities I'm working on right now. They're goals in progress, not finished achievements.</p>
       </div>
       <div class="timeline" id="timeline">
         <span class="tl-line" aria-hidden="true"><span class="tl-fill" id="tlFill"></span></span>
         <ol class="tl-list">
-        <li class="tl-item"><span class="tl-node" aria-hidden="true"></span><span class="idx">01</span><h3>Mastering Data Structures and Algorithms.</h3><span class="chip"><i></i>In progress</span></li>
-        <li class="tl-item"><span class="tl-node" aria-hidden="true"></span><span class="idx">02</span><h3>Improving competitive programming performance.</h3><span class="chip"><i></i>In progress</span></li>
-        <li class="tl-item"><span class="tl-node" aria-hidden="true"></span><span class="idx">03</span><h3>Developing practical software projects.</h3><span class="chip"><i></i>In progress</span></li>
-        <li class="tl-item"><span class="tl-node" aria-hidden="true"></span><span class="idx">04</span><h3>Exploring different fields within computer science.</h3><span class="chip"><i></i>In progress</span></li>
-        <li class="tl-item"><span class="tl-node" aria-hidden="true"></span><span class="idx">05</span><h3>Preparing for software engineering internships.</h3><span class="chip"><i></i>In progress</span></li>
-        <li class="tl-item"><span class="tl-node" aria-hidden="true"></span><span class="idx">06</span><h3>Building strong engineering fundamentals.</h3><span class="chip"><i></i>In progress</span></li>
+        <li class="tl-item"><span class="tl-node" aria-hidden="true"></span><span class="idx">01</span><h3>Mastering Data Structures and Algorithms.</h3></li>
+        <li class="tl-item"><span class="tl-node" aria-hidden="true"></span><span class="idx">02</span><h3>Improving competitive programming performance.</h3></li>
+        <li class="tl-item"><span class="tl-node" aria-hidden="true"></span><span class="idx">03</span><h3>Developing practical software projects.</h3></li>
+        <li class="tl-item"><span class="tl-node" aria-hidden="true"></span><span class="idx">04</span><h3>Exploring different fields within computer science.</h3></li>
+        <li class="tl-item"><span class="tl-node" aria-hidden="true"></span><span class="idx">05</span><h3>Preparing for software engineering internships.</h3></li>
+        <li class="tl-item"><span class="tl-node" aria-hidden="true"></span><span class="idx">06</span><h3>Building strong engineering fundamentals.</h3></li>
         </ol>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ===================== 08 INTERESTS ===================== -->
-<section class="section" id="interests" aria-labelledby="interests-title" data-bg="#FFFFFF">
-  <div class="wrap">
-    <div class="chapter"><span class="num">(08) — Interests</span><span class="rule"></span><span class="tail">Off the keyboard</span></div>
-    <div class="skills-head" style="margin-bottom:0">
-      <h2 class="h2 split-words" id="interests-title">Hobbies &amp; <em>Interests</em></h2>
-      <p class="lead" data-reveal style="max-width:42ch">Apart from programming, I enjoy sports and physical activities.</p>
-    </div>
-    <div class="hobby-grid">
-      <article class="hobby" data-reveal>
-        <span class="hn">01</span>
-        <svg viewBox="0 0 120 120" aria-hidden="true" data-draw>
-          <circle class="draw" cx="50" cy="52" r="30"/>
-          <path class="draw" d="M38 36 q12 -8 26 0"/>
-          <path class="draw" d="M70 74 L90 96 a5 5 0 0 1 -7.5 6.5 L62 81"/>
-          <g class="tt-ball mv"><circle class="draw" cx="96" cy="28" r="7"/></g>
-          <path class="draw" d="M20 110 H108" opacity=".5"/>
-        </svg>
-        <h3>Table Tennis</h3>
-      </article>
-      <article class="hobby" data-reveal>
-        <span class="hn">02</span>
-        <svg viewBox="0 0 120 120" aria-hidden="true" data-draw>
-          <defs><clipPath id="racketClip"><ellipse cx="48" cy="46" rx="22" ry="29" transform="rotate(-38 48 46)"/></clipPath></defs>
-          <ellipse class="draw" cx="48" cy="46" rx="24" ry="31" transform="rotate(-38 48 46)"/>
-          <g clip-path="url(#racketClip)">
-            <path class="draw" d="M14 40 L72 4 M18 52 L84 12 M24 64 L90 24 M32 74 L94 36 M42 82 L96 48"/>
-            <path class="draw" d="M20 20 L64 86 M32 12 L76 78 M44 6 L88 70 M58 2 L98 62"/>
-          </g>
-          <path class="draw" d="M66 70 L92 104"/>
-          <path class="draw" d="M62 74 L68 64"/>
-          <g class="lt-ball mv"><circle class="draw" cx="96" cy="26" r="9"/><path class="draw" d="M88 21 q8 8 16 0"/></g>
-        </svg>
-        <h3>Lawn Tennis</h3>
-      </article>
-      <article class="hobby" data-reveal>
-        <span class="hn">03</span>
-        <svg viewBox="0 0 120 120" aria-hidden="true" data-draw>
-          <g class="bd-shuttle mv">
-            <path class="draw" d="M50 92 a12 12 0 0 0 24 0 Z"/>
-            <path class="draw" d="M52 90 L34 30 M57 90 L50 24 M67 90 L74 24 M72 90 L90 30"/>
-            <path class="draw" d="M34 30 Q62 16 90 30"/>
-            <path class="draw" d="M42 62 Q62 54 82 62"/>
-          </g>
-          <path class="draw" d="M14 108 q30 -22 60 -10" opacity=".55" stroke-dasharray="2 5"/>
-        </svg>
-        <h3>Badminton</h3>
-      </article>
-      <article class="hobby" data-reveal>
-        <span class="hn">04</span>
-        <svg viewBox="0 0 120 120" aria-hidden="true" data-draw>
-          <path class="draw" d="M40 98 L40 18"/>
-          <path class="draw" d="M40 18 L76 29 L40 40"/>
-          <ellipse class="draw" cx="40" cy="100" rx="16" ry="4.5"/>
-          <path class="draw" d="M8 104 Q60 96 112 104" opacity=".5"/>
-          <g class="gf-ball mv"><circle class="draw" cx="90" cy="96" r="6"/></g>
-        </svg>
-        <h3>Golf</h3>
-      </article>
-    </div>
-  </div>
-</section>
-
 <!-- ===================== 09 CONTACT ===================== -->
 <section class="section contact" id="contact" aria-labelledby="contact-title" data-bg="#F6F1E7">
-  <canvas class="flow" id="contactFlow" aria-hidden="true"></canvas>
   <div class="wrap">
-    <div class="chapter"><span class="num">(09) — Contact</span><span class="rule"></span><span class="tail">Say hello</span></div>
+    <div class="chapter"><span class="num">(09) — Contact</span><span class="rule"></span></div>
     <h2 class="h2 split-words" id="contact-title">Let's Connect and <em>Build Something.</em></h2>
-    <p class="lead" data-reveal>I'm always interested in connecting with developers, learning from new experiences, collaborating on projects, and exploring opportunities.</p>
+    <p class="lead" data-reveal>Open to connecting, collaborating and new opportunities.</p>
     <a class="mail" id="mailLink" href="mailto:pratham.k26265@nst.rishihood.edu.in" aria-label="Email Pratham Kumar at pratham.k26265@nst.rishihood.edu.in"><span class="mail-text">pratham.k26265@nst.rishihood.edu.in</span><span class="ul" aria-hidden="true"><i></i></span></a>
     <div class="contact-btns" data-reveal>
       <a class="btn btn-primary magnetic" href="mailto:pratham.k26265@nst.rishihood.edu.in"><span class="lbl"><span data-text="Send Email">Send Email</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -1017,12 +955,9 @@ footer{padding:clamp(40px,6vw,80px) 0 28px;border-top:1px solid var(--hairline);
 <!-- ===================== 10 FOOTER ===================== -->
 <footer data-bg="#F6F1E7">
   <div class="wrap">
-    <div class="fname" aria-hidden="true"><span class="o">Pratham Kumar</span><span class="f" id="fnameFill">Pratham Kumar</span></div>
     <div class="fbar">
       <span>© <span id="year">2026</span> Pratham Kumar</span>
       <div class="socials" data-socials></div>
-      <span><span data-ist>--:--:--</span> IST · Sonipat</span>
-      <span>Designed &amp; built by Pratham Kumar</span>
       <a href="#home" class="top-link">Back to top <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
     </div>
   </div>
@@ -1110,7 +1045,7 @@ const PORTFOLIO_CONFIG = {
   // Empty lists are hidden on the page.
   education: {
     coursework: [],
-    certifications: ["ICPC — Certificate of Participation"],
+    certifications: [],
     achievements: []
   },
 
@@ -1229,17 +1164,6 @@ function renderProjects(){
   }).join('');
 }
 
-function renderEducation(){
-  const e = PORTFOLIO_CONFIG.education;
-  const groups = [['Relevant Coursework', e.coursework], ['Certifications', e.certifications], ['Academic Achievements', e.achievements]]
-    .filter(([, items]) => items && items.length);
-  if (!groups.length) { $('.edu-slots').remove(); return; }
-  $('#eduSlots').style.gridTemplateColumns = `repeat(${groups.length}, minmax(0,1fr))`;
-  $('#eduSlots').innerHTML = groups.map(([title, items]) => `<div class="slot">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14l-1.5 7 5-3 5 3-1.5-7"/></svg>
-      <div><strong>${title}</strong><ul>${items.map(i => `<li>${esc(i)}</li>`).join('')}</ul></div></div>`).join('');
-}
-
 function renderStatic(){
   $('[data-status]').textContent = PORTFOLIO_CONFIG.statusChip;
   // Achievements boxes: shown only when filled in
@@ -1268,7 +1192,10 @@ function splitWords(root){
           if (!part) return;
           if (/^\s+$/.test(part)) { frag.append(document.createTextNode(' ')); return; }
           const w = document.createElement('span'); w.className = 'w';
-          const i = document.createElement('span'); i.className = 'wi'; i.textContent = part;
+          const i = document.createElement('span'); i.className = 'wi';
+          // Tighten trailing full stops: the font's period is wide at display sizes
+          if (/\.$/.test(part) && part.length > 1) { i.textContent = part.slice(0, -1); const d = document.createElement('span'); d.className = 'pd'; d.textContent = '.'; i.append(d); }
+          else i.textContent = part;
           w.append(i); frag.append(w);
         });
         n.replaceWith(frag);
@@ -1277,108 +1204,6 @@ function splitWords(root){
   };
   walk(root);
   root.classList.add('is-split');
-}
-
-/* =========================================================
-   CLOCK
-   ========================================================= */
-function startClock(){
-  const fmt = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Kolkata', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false });
-  const tick = () => { const t = fmt.format(new Date()); $$('[data-ist]').forEach(el => el.textContent = t); };
-  tick(); setInterval(tick, 1000);
-}
-
-/* =========================================================
-   FLOW FIELD (gold silk lines on canvas)
-   ========================================================= */
-class FlowField {
-  constructor(canvas, { alpha = 1, spacing = 26 } = {}){
-    this.c = canvas; this.ctx = canvas.getContext('2d');
-    this.alpha = alpha; this.spacing = spacing;
-    this.mouse = { x: -9999, y: -9999, tx: -9999, ty: -9999 };
-    this.running = false; this.visible = true; this.last = 0; this.t = Math.random() * 10000;
-    this.static = reduceMotion || isMobile();
-    this.resize = this.resize.bind(this); this.loop = this.loop.bind(this);
-    this.resize();
-    addEventListener('resize', () => { clearTimeout(this._r); this._r = setTimeout(this.resize, 150); });
-    if (!this.static) {
-      canvas.parentElement.addEventListener('pointermove', e => {
-        const r = canvas.getBoundingClientRect(); this.mouse.tx = e.clientX - r.left; this.mouse.ty = e.clientY - r.top;
-      });
-      canvas.parentElement.addEventListener('pointerleave', () => { this.mouse.tx = -9999; this.mouse.ty = -9999; });
-      new IntersectionObserver(([en]) => { this.visible = en.isIntersecting; if (this.visible) this.start(); }).observe(canvas);
-      document.addEventListener('visibilitychange', () => { if (!document.hidden) this.start(); });
-      this.start();
-    }
-  }
-  resize(){
-    const dpr = Math.min(devicePixelRatio || 1, 1.5);
-    const r = this.c.getBoundingClientRect();
-    this.w = r.width; this.h = r.height;
-    this.c.width = Math.round(r.width * dpr); this.c.height = Math.round(r.height * dpr);
-    this.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    this.static = reduceMotion || isMobile();
-    this.draw();
-  }
-  start(){ if (!this.running && !this.static) { this.running = true; requestAnimationFrame(this.loop); } }
-  loop(now){
-    if (!this.visible || document.hidden || this.static) { this.running = false; return; }
-    if (now - this.last > 30) { // ~33fps is plenty for slow silk
-      this.t += (now - this.last) || 16; this.last = now;
-      const m = this.mouse;
-      if (m.tx < -9000) { m.x += (m.tx - m.x) * .02; m.y += (m.ty - m.y) * .02; }
-      else { if (m.x < -9000) { m.x = m.tx; m.y = m.ty; } m.x += (m.tx - m.x) * .08; m.y += (m.ty - m.y) * .08; }
-      this.draw();
-    }
-    requestAnimationFrame(this.loop);
-  }
-  draw(){
-    const { ctx, w, h, t } = this; if (!w) return;
-    ctx.clearRect(0, 0, w, h);
-    const n = Math.max(10, Math.round(h / this.spacing)), step = 14, m = this.mouse;
-    for (let i = 0; i < n; i++) {
-      const base = (i + .5) * h / n;
-      const a = (0.07 + 0.16 * Math.pow(Math.sin(i / n * Math.PI), 2)) * this.alpha;
-      ctx.beginPath();
-      for (let x = -step; x <= w + step; x += step) {
-        let y = base
-          + Math.sin(x * 0.0036 + t * 0.00028 + i * 0.32) * 16
-          + Math.sin(x * 0.0011 - t * 0.00017 + i * 0.85) * 26
-          + Math.sin((x + i * 40) * 0.0007 + t * 0.0001) * 34;
-        const dx = x - m.x, dy = y - m.y, d2 = dx * dx + dy * dy;
-        if (d2 < 40000) { const d = Math.sqrt(d2) || 1, f = (200 - d) / 200; y += (dy / d) * f * f * 46; }
-        x === -step ? ctx.moveTo(x, y) : ctx.lineTo(x, y);
-      }
-      ctx.strokeStyle = `rgba(184,145,58,${a.toFixed(3)})`;
-      ctx.lineWidth = 1; ctx.stroke();
-    }
-  }
-}
-
-/* =========================================================
-   MARQUEE (velocity-reactive)
-   ========================================================= */
-function initMarquee(){
-  const track = $('[data-marquee]'); if (!track) return;
-  const unit = track.innerHTML;
-  track.innerHTML = unit + unit + unit + unit;
-  if (reduceMotion) return;
-  let x = 0, dir = -1, boost = 0, lastY = scrollY, unitW = track.scrollWidth / 4, visible = true;
-  addEventListener('resize', () => unitW = track.scrollWidth / 4);
-  new IntersectionObserver(([e]) => visible = e.isIntersecting).observe(track.parentElement);
-  addEventListener('scroll', () => {
-    const dy = scrollY - lastY; lastY = scrollY;
-    if (Math.abs(dy) > 0) dir = dy > 0 ? -1 : 1;
-    boost = Math.min(Math.abs(dy) * .35, 14);
-  }, { passive: true });
-  (function frame(){
-    if (visible) {
-      x += dir * (0.6 + boost); boost *= .92;
-      if (x <= -unitW) x += unitW; if (x > 0) x -= unitW;
-      track.style.transform = `translate3d(${x}px,0,0)`;
-    }
-    requestAnimationFrame(frame);
-  })();
 }
 
 /* =========================================================
@@ -1493,9 +1318,9 @@ function initCopy(){
 function rollTo(el, value){
   const s = String(value);
   el.setAttribute('aria-label', s);
-  el.innerHTML = [...s].map(ch => /\d/.test(ch)
+  el.innerHTML = '<span class="roll">' + [...s].map(ch => /\d/.test(ch)
     ? `<span class="digit" aria-hidden="true"><span class="reel">${'0123456789'.split('').map(d => `<span>${d}</span>`).join('')}</span></span>`
-    : `<span aria-hidden="true">${esc(ch)}</span>`).join('');
+    : `<span aria-hidden="true">${esc(ch)}</span>`).join('') + '</span>';
   const reels = $$('.reel', el);
   const digits = [...s].filter(c => /\d/.test(c));
   requestAnimationFrame(() => requestAnimationFrame(() => reels.forEach((r, i) => {
@@ -1673,28 +1498,6 @@ function initDrawings(){
   $$('[data-draw]').forEach(s => io.observe(s));
 }
 
-function initEduBorder(){
-  const card = $('#eduCard'), svg = $('.edu-border', card), r1 = $('.r1', svg), r2 = $('.r2', svg);
-  let drawn = false;
-  const size = () => {
-    const w = card.offsetWidth, h = card.offsetHeight;
-    svg.setAttribute('viewBox', `0 0 ${w} ${h}`);
-    [[r1, 10, 1], [r2, 16, .6]].forEach(([r, inset, sw]) => {
-      r.setAttribute('x', inset); r.setAttribute('y', inset);
-      r.setAttribute('width', w - inset * 2); r.setAttribute('height', h - inset * 2);
-      r.setAttribute('stroke-width', sw);
-      const len = 2 * (w + h - inset * 4);
-      r.style.strokeDasharray = len;
-      r.style.strokeDashoffset = (drawn || reduceMotion) ? 0 : len;
-    });
-  };
-  size(); addEventListener('resize', size);
-  new IntersectionObserver(([en], o) => {
-    if (!en.isIntersecting) return; o.disconnect(); drawn = true;
-    [r1, r2].forEach((r, i) => { r.style.transition = `stroke-dashoffset 2.4s cubic-bezier(.22,1,.36,1) ${i * .3}s`; r.style.strokeDashoffset = 0; });
-  }, { threshold: .25 }).observe(card);
-}
-
 function initTokenizer(){
   $$('[data-tok]').forEach(stage => {
     if (reduceMotion) { stage.classList.add('split'); return; }
@@ -1862,8 +1665,6 @@ function initGsap(){
   mt.setAttribute('aria-hidden', 'true');
   gsap.from($$('.ch', mt), { yPercent: 100, autoAlpha: 0, stagger: .018, duration: .8, ease: 'power3.out', scrollTrigger: { trigger: '#mailLink', start: 'top 88%', once: true } });
 
-  // Footer name fills with gold as you reach the end
-  gsap.to('#fnameFill', { clipPath: 'inset(0 0% 0 0)', ease: 'none', scrollTrigger: { trigger: 'footer', start: 'top 85%', end: 'bottom bottom', scrub: true } });
 
   // Page background eases between ivory, white and ivory-deep
   $$('[data-bg]').forEach(sec => ST.create({
@@ -1917,16 +1718,13 @@ function runLoader(done){
    BOOT
    ========================================================= */
 document.addEventListener('DOMContentLoaded', () => {
-  applyLayout(); renderIcons(); renderProjects(); renderEducation(); renderStatic();
+  applyLayout(); renderIcons(); renderProjects(); renderStatic();
   $$('.split-words').forEach(splitWords);
-  startClock(); initNav(); initCopy(); initMusic(); initMarquee();
-  initDrawings(); initEduBorder(); initTokenizer(); initProblemSolving();
-  new FlowField($('#heroFlow'), { alpha: 1 });
-  new FlowField($('#contactFlow'), { alpha: .6, spacing: 30 });
+  initNav(); initCopy(); initMusic(); 
+  initTokenizer(); initProblemSolving();
   const gsapOn = initGsap();
   if (!gsapOn) {
     initTimelineFallback();
-    $('#fnameFill').style.clipPath = 'inset(0 0 0 0)';
     $$('[data-scrub-words]').forEach(q => q.style.opacity = 1);
   }
   initMagnetic();
